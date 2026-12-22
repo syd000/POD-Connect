@@ -1,6 +1,27 @@
 # POD-Connect
 ## **by SWEetPeas Co.**
 
+---
+
+A cross-platform campus mobile application developed for CEN 3031 (Software Engineering) to help students navigate campus resources, events, and schedules.
+
+This repository is an archived and reorganized copy of the original project.
+
+## My Contributions
+- Built a cross-platform mobile application using React Native for finding and creating 50+ campus events and organizations.
+- Developed reusable UI components and navigation, and application state management for core event management features like event filtering, RSVP, and club favoriting.
+- Designed all core interfaces in Figma and added event sorting and dynamic headcounts using context state management.
+
+## Credits
+Originally built as a group project by:
+- [Sydney Fung (@syd000)](https://github.com/syd000)
+- [Areli Smith (@smithareli)](https://github.com/smithareli)
+- [Jasmine Yang (@jy06210)](https://github.com/jy06210)
+- [Estelle Paz (@estellepaz12)](https://github.com/estellepaz12)
+- Originally hosted at [SWEetPeas-Co](https://github.com/SWEetPeas-Co/POD-Connect)
+
+---
+
 ## **Objective**
 
 Communities, clubs, and interest groups frequently struggle to keep track of their events and activities. Important information such as dates, locations, and attendance details can easily become scattered across emails, messaging platforms, or social media posts. This fragmentation makes it difficult for members to stay informed and participate in events.
